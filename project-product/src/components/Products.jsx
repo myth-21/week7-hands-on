@@ -9,7 +9,7 @@ function Products() {
       brand: 'Apple',
       description:
         'Active noise cancellation with adaptive transparency mode and spatial audio for immersive sound.',
-      image: './assests/airpods.jpg',
+      image: 'https://picsum.photos/seed/airpodspro/400/400',
     },
     {
       productId: 2,
