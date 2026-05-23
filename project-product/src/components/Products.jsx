@@ -1,4 +1,4 @@
-import Product from "./product.jsx";
+import Product from "./product";
 import React from "react";
 
 function Products() {
