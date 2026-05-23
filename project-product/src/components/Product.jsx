@@ -1,6 +1,8 @@
 function Product({ product }) {
+
   return (
     <div className="bg-white rounded-2xl shadow-md overflow-hidden hover:scale-105 transition duration-300">
+
       <img
         src={product.image}
         alt={product.name}
@@ -8,6 +10,7 @@ function Product({ product }) {
       />
 
       <div className="p-5 space-y-3">
+
         <h2 className="text-xl font-bold text-gray-800">
           {product.name}
         </h2>
@@ -21,11 +24,13 @@ function Product({ product }) {
         </p>
 
         <p className="text-2xl font-bold text-blue-600">
-  Price: ₹{product.price}
-</p>
+          Price: ₹{product.price}
+        </p>
+
       </div>
+
     </div>
-  )
+  );
 }
 
-export default Product
+export default Product;
