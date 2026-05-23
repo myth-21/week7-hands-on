@@ -21,8 +21,8 @@ function Product({ product }) {
         </p>
 
         <p className="text-2xl font-bold text-blue-600">
-          ${product.price}
-          </p>
+  Price: ₹{product.price}
+</p>
       </div>
     </div>
   )
